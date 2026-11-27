@@ -1,0 +1,10 @@
+original SHA256: b869c8d26df25e096ad00addfc218e76c9e63da7dc9b78af6c58b491f3339e98
+=== A 相：原实现 ===
+26 passed in 8.21s
+=== B 相：变异（补丁不再贴回旧片段）===
+9 failed, 17 passed in 6.80s
+B 相变红用例含 AC1，符合预期
+=== C 相：恢复后复跑 ===
+26 passed in 7.55s
+源文件 SHA256 变异前后一致：b869c8d26df25e096ad00addfc218e76c9e63da7dc9b78af6c58b491f3339e98
+MUTATION CHECK: PASS

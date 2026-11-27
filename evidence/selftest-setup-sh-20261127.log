@@ -1,0 +1,33 @@
+PY=.venv/bin/python (Python 3.12.3)
+TEST_PY=.venv/bin/python (pytest 9.2.0)
+=== 1/3 自测 pytest ===
+..........................                                               [100%]
+26 passed in 9.51s
+=== 2/3 变异自证 ===
+original SHA256: b869c8d26df25e096ad00addfc218e76c9e63da7dc9b78af6c58b491f3339e98
+=== A 相：原实现 ===
+26 passed in 10.43s
+=== B 相：变异（补丁不再贴回旧片段）===
+9 failed, 17 passed in 10.81s
+B 相变红用例含 AC1，符合预期
+=== C 相：恢复后复跑 ===
+26 passed in 10.42s
+源文件 SHA256 变异前后一致：b869c8d26df25e096ad00addfc218e76c9e63da7dc9b78af6c58b491f3339e98
+MUTATION CHECK: PASS
+=== 3/3 核对 MANIFEST ===
+.github/workflows/ci.yml: OK
+.gitignore: OK
+ACCEPTANCE-EVIDENCE.md: OK
+README.md: OK
+evidence/mutation-check-20261127.log: OK
+evidence/pytest-20261127.log: OK
+requirements.txt: OK
+scripts/mutation_check.py: OK
+scripts/run_all.sh: OK
+setup.sh: OK
+src/__init__.py: OK
+src/change_log.py: OK
+src/interaction_history.py: OK
+src/patch.py: OK
+tests/test_interaction_history.py: OK
+SELFTEST: PASS
